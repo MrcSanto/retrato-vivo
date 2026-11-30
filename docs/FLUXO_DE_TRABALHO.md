@@ -48,8 +48,8 @@ na `main`, integrado na interface e testado. Falta preparar a entrega:
 
 | | O que | Quem |
 |---|---|---|
-| 1 | **Vídeo demo de 30 a 60 s** e o link no README (hoje está "_(em breve)_") | Marcos Paulo |
-| 2 | **Ensaio de até 10 min**, com fotos que ninguém usou no desenvolvimento (roteiro em [DIFERENCIAL.md](DIFERENCIAL.md#roteiro-sugerido-para-a-apresentação)) | todos |
+| 1 | ✅ **Vídeo demo** gravado com fotos reais de família e link no README (29/11) | Marco |
+| 2 | **Ensaio de até 7 min**, com fotos que ninguém usou no desenvolvimento (roteiro em [APRESENTACAO.md](APRESENTACAO.md)) | todos |
 | 3 | **Preparar o notebook da apresentação:** `pip install -r requirements.txt`, `python -m retrato_vivo modelos` (~1,9 GB, fazer antes, não na sala) e abrir a interface no projetor | quem levar o notebook |
 | 4 | Limitações conhecidas, para **assumir na apresentação** em vez de corrigir agora: vinco que cruza cabelo fica com um trecho sem reparo; a detecção automática de rasgos é básica (o caminho é pintar o rasgo na aba Máscara e deixar o LaMa preencher); a super-resolução tem ganho modesto | todos |
 
@@ -365,8 +365,8 @@ rodam sem tela.
 
 **Também é responsabilidade do Marcos Paulo:** README final (prints e link do vídeo) e
 gravação do vídeo demo de 30 a 60 s. As capturas de tela entraram no README em 23/11
-(`docs/img/`, feitas com as fotos de exemplo de `imagens/`). Falta gravar o vídeo e pôr o
-link no README.
+(`docs/img/`, feitas com as fotos de exemplo de `imagens/`). O vídeo foi gravado em 29/11 e
+o link está no README.
 
 ---
 
@@ -491,9 +491,10 @@ colorização guiada por clique; laudo de restauração em HTML/PDF.
 - [x] **Tudo o que a proposta enviada ao professor prometeu:** correção de perspectiva, Canny vs. HED,
       slider antes/depois (ver seção 6.4)
 - [x] **GUI** funcional (PySide6)
-- [ ] **Aplicabilidade prática:** restaurar fotos de família, de forma acessível para leigos
+- [x] **Aplicabilidade prática:** restaurar fotos de família, de forma acessível para leigos
+      (testado em 29/11 com fotos reais de família fotografadas com o celular; são as do vídeo demo)
 - [x] **Técnicas de PI claras:** morfologia, segmentação, histerese, inpainting, NLM, CLAHE
-- [ ] **Vídeo demo de 30 a 60 s**, com link no README
+- [x] **Vídeo demo**, com link no README (29/11)
 - [x] **Flexibilidade de arquivos:** qualquer formato, tamanho, P&B/colorida, 16 bits, alfa, acentos, celular
 - [x] Repo **compartilhado com `rafaelrieder`**
 - [x] **Commits dos três, equilibrados** (28/11, sem contar merges: Igor 27, Marco 30, Marcos Paulo 33)
