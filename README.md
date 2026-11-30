@@ -5,7 +5,7 @@ Restaurador de fotos antigas com OpenCV e Deep Learning. Trabalho final de
 
 **Equipe:** Igor Zanette · Marco Antonio Santolin · Marcos Paulo de Medeiros
 
-🎬 **Vídeo demonstrativo:** _(em breve)_
+🎬 **[Vídeo demonstrativo](https://drive.google.com/file/d/1m4t5xrW77cn44bRckp5knM3mJkgUpeEJ/view?usp=drive_link)**
 
 ![A interface comparando a foto riscada (antes) com a restaurada e colorida (depois)](docs/img/antes_depois.jpg)
 
